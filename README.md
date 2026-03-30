@@ -1,4 +1,4 @@
-#Intelligent Care Assistant
+# Intelligent Care Assistant
 
 A Python-based pipeline for generating, analyzing, and summarizing IoT-based care activity data for residents, with AI-powered deviation detection, role-aware summaries, and supervisor review.
 
